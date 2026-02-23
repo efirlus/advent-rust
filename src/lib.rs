@@ -22,3 +22,6 @@ pub mod 수리수리_다리_수리;
 #[path = "day08.rs"]
 pub mod 선형_공명점;
 
+#[path = "day09.rs"]
+pub mod 디스크_조각모음;
+
